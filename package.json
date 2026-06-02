@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "express": "^4.22.2"
+  },
+  "name": "studreg",
+  "version": "1.0.0",
+  "main": "studregnode.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

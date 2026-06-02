@@ -1,0 +1,8 @@
+version: '3'
+
+services:
+  studreg:
+    build: .
+    container_name: studregcontainer2
+    ports:
+      - "8081:8081"
